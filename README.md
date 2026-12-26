@@ -12,4 +12,4 @@
 
 **Currently learning:** Triton kernels · quantization (FP8/INT4) · torch.compile internals
 
-📫 ttsirinop@gmail.com · BS Computer Science @ UMGC (Dec 2026)
+📫 ttsirinop@gmail.com · BS Computer Science @ UMGC
